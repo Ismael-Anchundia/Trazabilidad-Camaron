@@ -309,7 +309,7 @@
   }
 
   async function alterarEvento(lote, idx){
-    const nuevaTemp = prompt('Simular alteración: nueva temperatura registrada (ej. cambiar 4.0 por 9.0)', lots[lote][idx].temp);
+    const nuevaTemp = prompt('Nueva temperatura registrada', lots[lote][idx].temp);
     if(nuevaTemp === null) return;
     lots[lote][idx].temp = nuevaTemp; // el dato cambia, pero el hash guardado NO se recalcula: así se simula el fraude
     await persist();
